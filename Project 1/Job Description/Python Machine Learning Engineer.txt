@@ -1,0 +1,8 @@
+Python Machine Learning Engineer
+
+We need a Python Machine Learning Engineer with Python, Machine Learning, SQL,
+Scikit-learn, and NLP skills. Responsibilities include data preprocessing,
+model development, and evaluating models.
+
+Required: Bachelor's degree in Computer Science or a related field and at
+least two years of relevant professional experience.

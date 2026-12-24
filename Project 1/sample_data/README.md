@@ -1,0 +1,1 @@
+Use sample_job_description.txt as the job description. Upload your own PDF or DOCX resumes to screen; this project does not bundle fabricated candidate results. A text resume can be saved as DOCX for a quick local smoke check.
