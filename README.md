@@ -1,4 +1,4 @@
-# TalentLens — AI Resume Screening & Candidate Ranking
+# TalentLens : AI Resume Screening & Candidate Ranking
 
 TalentLens is a locally run recruiter workspace for comparing resumes against a job description. It extracts resume information, calculates an explainable relevance score, and presents a ranked shortlist for **human review**. It does not make hiring or rejection decisions.
 
